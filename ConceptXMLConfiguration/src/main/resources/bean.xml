@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+<!--    <bean id = "orderService"-->
+<!--          class = "com.jecrc.OrderService"-->
+<!--          name="orderServiceBean,orderServiceBean1,orderServiceBean2"-->
+
+<!--    />-->
+
+<!--    <bean id = "paymentService" class = "com.jecrc.Payment.PaymentService">-->
+<!--        <constructor-arg value="UPI" index="0"/>-->
+<!--        <constructor-arg value="3" index="1"/>-->
+
+
+<!--    </bean>-->
+
+<!--    <bean id = "orderService" class = "com.jecrc.OrderService">-->
+<!--        <property name="paymentServiceBean" ref="paymentService"/>-->
+<!--    </bean>-->
+
+    <!--    <bean id = "orderService" class = "com.jecrc.OrderService" >-->
+<!--        <constructor-arg ref="paymentService"/>-->
+<!--    </bean>-->
+
+    <bean id="upiPaymentService" class="com.jecrc.Payment.UpiPaymentService" primary="true"></bean>
+<!--    <bean id="cardPaymentService" class="com.jecrc.Payment.CardPaymentService"></bean>-->
+<!--    <bean id="orderService" class="com.jecrc.OrderService">-->
+<!--        <constructor-arg ref="cardPaymentService"></constructor-arg>-->
+<!--    </bean>-->
+
+<!--    <bean id="userService" class="com.jecrc.UserService" scope="prototype">-->
+<!--        <constructor-arg name="usernames">-->
+<!--            <list>-->
+<!--                <value>Payanshi</value>-->
+<!--                <value>Mahima</value>-->
+<!--                <value>Akshita</value>-->
+<!--                <value>Priyansh</value>-->
+<!--            </list>-->
+<!--        </constructor-arg>-->
+<!--    </bean>-->
+
+<!--    <bean id="userService" class="com.jecrc.UserService" init-method="init" destroy-method="cleanUp" ></bean>-->
+
+</beans>
