@@ -1,0 +1,10 @@
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\controller\StudentController.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\dto\StudentRequestDto.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\dto\StudentResponseDto.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\entity\Student.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\exception\GlobalExceptionHandler.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\exception\ResourceNotFoundException.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\repository\StudentRepository.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\service\StudentService.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\serviceImpl\StudentServiceImpl.java
+C:\Users\jaind\SpringProjects\CrudSpringDemoAssignment\src\main\java\com\jecrc\studentmanagement\StudentManagementApplication.java

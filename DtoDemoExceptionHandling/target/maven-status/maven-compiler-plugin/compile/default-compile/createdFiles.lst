@@ -1,0 +1,10 @@
+com\jecrc\studentmanagement\service\StudentService.class
+com\jecrc\studentmanagement\StudentManagementApplication.class
+com\jecrc\studentmanagement\dto\StudentResponseDto.class
+com\jecrc\studentmanagement\exception\ResourceNotFoundException.class
+com\jecrc\studentmanagement\serviceImpl\StudentServiceImpl.class
+com\jecrc\studentmanagement\dto\StudentRequestDto.class
+com\jecrc\studentmanagement\repository\StudentRepository.class
+com\jecrc\studentmanagement\controller\StudentController.class
+com\jecrc\studentmanagement\exception\GlobalExceptionHandler.class
+com\jecrc\studentmanagement\entity\Student.class
